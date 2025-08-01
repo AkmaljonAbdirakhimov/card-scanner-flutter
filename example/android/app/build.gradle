@@ -33,14 +33,14 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     compileSdkVersion 34
-    namespace 'com.nateshmbhat.card_scanner_example'
+    namespace 'com.flutterwithakmaljon.card_scanner_example'
     lintOptions {
         disable 'InvalidPackage'
     }
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId "com.nateshmbhat.card_scanner_example"
+        applicationId "com.flutterwithakmaljon.card_scanner_example"
         minSdkVersion 21
         targetSdkVersion 29
         versionCode flutterVersionCode.toInteger()

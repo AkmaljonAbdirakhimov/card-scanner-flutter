@@ -1,4 +1,4 @@
-group 'com.nateshmbhat.card_scanner'
+group 'com.flutterwithakmaljon.card_scanner'
 version '1.0'
 
 buildscript {
@@ -28,7 +28,7 @@ apply plugin: 'kotlin-android'
 
 android {
     compileSdkVersion 34
-    namespace 'com.nateshmbhat.card_scanner'
+    namespace 'com.flutterwithakmaljon.card_scanner'
     defaultConfig {
         minSdkVersion 21
     }

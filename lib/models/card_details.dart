@@ -1,4 +1,4 @@
-// @author nateshmbhat created on 30,June,2020
+// @author flutterwithakmaljon created on 30,June,2020
 
 import 'package:card_scanner/utils.dart';
 

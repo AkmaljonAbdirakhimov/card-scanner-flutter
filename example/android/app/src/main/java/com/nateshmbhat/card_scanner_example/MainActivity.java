@@ -1,4 +1,4 @@
-package com.nateshmbhat.card_scanner_example;
+package com.flutterwithakmaljon.card_scanner_example;
 
 import io.flutter.embedding.android.FlutterActivity;
 

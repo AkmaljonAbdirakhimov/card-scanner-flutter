@@ -1,9 +1,9 @@
-package com.nateshmbhat.card_scanner.scanner_core.models
+package com.flutterwithakmaljon.card_scanner.scanner_core.models
 
 import android.os.Parcel
 import android.os.Parcelable
 
-//@author nateshmbhat created on 27,June,2020
+//@author flutterwithakmaljon created on 27,June,2020
 
 data class CardDetails(
         val cardNumber: String,

@@ -20,7 +20,7 @@ flutter:
  plugin:
     platforms:
       android:
-        package: com.nateshmbhat.card_scanner
+        package: com.flutterwithakmaljon.card_scanner
         pluginClass: CardScannerPlugin
       ios:
         pluginClass: CardScannerPlugin

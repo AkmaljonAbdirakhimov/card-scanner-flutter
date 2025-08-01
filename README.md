@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nateshmbhat/card-scanner-flutter/master/.github/logobig.gif?sanitize=true" width="250px">
+  <img src="https://raw.githubusercontent.com/flutterwithakmaljon/card-scanner-flutter/master/.github/logobig.gif?sanitize=true" width="250px">
 </p>
 <h2 align="center">Fast, Accurate and Secure Credit & Debit card scanner for Flutter </h2>
 
 [![](https://img.shields.io/pub/v/card_scanner)](https://pub.dev/packages/card_scanner)
-[![](https://img.shields.io/badge/package-flutter-blue)](https://github.com/nateshmbhat/card-scanner-flutter)
-[![](https://img.shields.io/github/license/nateshmbhat/card-scanner-flutter)](https://github.com/nateshmbhat/card-scanner)
-[![](https://img.shields.io/github/languages/code-size/nateshmbhat/card-scanner-flutter)](https://github.com/nateshmbhat/card-scanner-flutter)
-[![](https://img.shields.io/badge/platform-android%20%26%20ios-bg)](https://github.com/nateshmbhat/card-scanner-flutter)
-[![](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fgithub.com%2Fnateshmbhat%2Fcard-scanner-flutter)](https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fgithub.com%2Fnateshmbhat%2Fcard-scanner-flutter)
+[![](https://img.shields.io/badge/package-flutter-blue)](https://github.com/flutterwithakmaljon/card-scanner-flutter)
+[![](https://img.shields.io/github/license/flutterwithakmaljon/card-scanner-flutter)](https://github.com/flutterwithakmaljon/card-scanner)
+[![](https://img.shields.io/github/languages/code-size/flutterwithakmaljon/card-scanner-flutter)](https://github.com/flutterwithakmaljon/card-scanner-flutter)
+[![](https://img.shields.io/badge/platform-android%20%26%20ios-bg)](https://github.com/flutterwithakmaljon/card-scanner-flutter)
+[![](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fgithub.com%2Fflutterwithakmaljon%2Fcard-scanner-flutter)](https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fgithub.com%2Fflutterwithakmaljon%2Fcard-scanner-flutter)
 
 **card_scanner** is a flutter plugin for accurately and quickly scanning debit and credit cards.
 
@@ -24,7 +24,7 @@
 
 
 ### Get Demo App Here :
-[![Vision App](https://raw.githubusercontent.com/wiki/blinkid/blinkid-android/images/playstore.png)](https://play.google.com/store/apps/details?id=com.nateshmbhat.card_scanner_example) 
+[![Vision App](https://raw.githubusercontent.com/wiki/blinkid/blinkid-android/images/playstore.png)](https://play.google.com/store/apps/details?id=com.flutterwithakmaljon.card_scanner_example) 
 
 
 ## Install
